@@ -31,7 +31,7 @@ double calcMod(Beatmap beatmap, int combo){
 int main(){
     std::ofstream writeFails("point_fails.txt"); //for any maps that break kert's calc/aren't std
     std::ofstream write_passes("points.csv"); //file name for the outputted points
-    string maps_path = "F:/2026_04_01_osu_files"; //file location for your map directory
+    string maps_path = std::getenv("PATH"); //file location for your map directory
 
     //checks all maps for FL, HDFL, and HDHRFL combos
     std::vector<int> checkCombos = {MODS::FL, MODS::FL + MODS::HD, MODS::FL + MODS::HD + MODS::HR};
